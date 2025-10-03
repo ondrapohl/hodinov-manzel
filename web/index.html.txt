@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hodinový Manžel — Rychlá pomoc u vás doma</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#"><img src="images/logo.png" alt="Hodinový Manžel" /></a>
+      <nav class="nav">
+        <a href="#sluzby">Služby</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#reference">Reference</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="btn-reserve" href="#kontakt">Rezervovat</a>
+      <button class="burger" aria-label="menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-image" aria-hidden="true"></div>
+    <div class="hero-inner container">
+      <h1 class="hero-title">Hodinový Manžel — přijedeme, spravíme, uklidíme</h1>
+      <p class="hero-sub">Montáže, drobné elektro, instalace, opravy a drobné řemeslo. Férové ceny, rychlé termíny.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#sluzby">Naše služby</a>
+        <a class="btn ghost" href="#kontakt">Zavolat / Rezervovat</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="sluzby" class="services">
+      <h2>Nejčastější služby</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/service1.jpg" alt="Montáže nábytku" />
+          <div class="card-body">
+            <h3>Montáže a skládačky</h3>
+            <p>Rychlé sestavení nábytku, připevnění polic, instalace TV držáků.</p>
+            <a class="btn" href="#kontakt">Objednat</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/service2.jpg" alt="Drobné elektro" />
+          <div class="card-body">
+            <h3>Drobné elektro a zásuvky</h3>
+            <p>Výměna zásuvek, připojení spotřebičů, drobné opravy elektro.</p>
+            <a class="btn" href="#kontakt">Objednat</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/service3.jpg" alt="Instalace" />
+          <div class="card-body">
+            <h3>Instalace a opravy</h3>
+            <p>Montáž poliček, závěsů, opravování kapající baterie, drobné topení.</p>
+            <a class="btn" href="#kontakt">Objednat</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cenik" class="pricing">
+      <h2>Ceník (orientačně)</h2>
+      <div class="price-grid">
+        <div class="price">
+          <h3>Hodinová sazba</h3>
+          <p class="big">450 Kč / hod</p>
+          <p>Min. 1 hodina. Materiál a doprava navíc dle dohody.</p>
+        </div>
+        <div class="price">
+          <h3>Jednoduchá montáž</h3>
+          <p class="big">od 300 Kč</p>
+          <p>Skutečná cena podle náročnosti.</p>
+        </div>
+        <div class="price">
+          <h3>Servisní výjezd</h3>
+          <p class="big">150 Kč doprava</p>
+          <p>Při objednávce nad 2 hodiny doprava zdarma.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reference" class="testimonials">
+      <h2>Co říkají lidi</h2>
+      <div class="test-grid">
+        <blockquote>
+          <p>„Zařídil nám vše během hodiny, super komunikace a rozumná cena.“</p>
+          <cite>- Jana, Rychnov nad Kněžnou</cite>
+        </blockquote>
+        <blockquote>
+          <p>„Konečně někdo, kdo přiveze nářadí a vše rychle udělá. Doporučuju.“</p>
+          <cite>- Petr, Častolovice</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact">
+      <h2>Kontakt & rezervace</h2>
+      <p>Telefon: <a href="tel:+420 604 110 988">+420 739242525</a></p>
+      <p>Email: <a href="mailto:ondratom22@gmail.com">ondratom22@gmail.com</a></p>
+      <form class="contact-form" action="#" onsubmit="alert('Díky! Ozveme se ti.'); return false;">
+        <div class="row">
+          <input type="text" name="name" placeholder="Tvoje jméno" required />
+          <input type="tel" name="phone" placeholder="Telefon" required />
+        </div>
+        <textarea name="message" placeholder="Co potřebuješ udělat?" required></textarea>
+        <button class="btn" type="submit">Požádat o termín</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Hodinový Manžel — rychlé opravy a montáže. <span class="muted">Volej: +420 739 242 525</span></p>
+    </div>
+  </footer>
+
+  <script>
+    // jednoduché mobile menu close
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.burger') && !e.target.closest('.nav')) {
+        document.body.classList.remove('nav-open');
+      }
+    });
+  </script>
+</body>
+</html>
